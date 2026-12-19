@@ -6,29 +6,23 @@ services:
     buildCommand: npm install
     startCommand: npm start
     healthCheckPath: /api/health
-    disk:
-      name: emilyventures-data
-      mountPath: /var/data
-      sizeGB: 1
-    envVars:
-      - key: NODE_ENV
-        value: production
-      - key: 
-        value: /var/data
+    envers:
+      - key: NOVE_ENV
+        value: production 
       - key: PAYMENT_CURRENCY
         value: USD
       - key: BASE_URL
-        sync: false
+        sync: falae
       - key: JWT_SECRET
-        generateValue: true
-      - key: ADMIN_NAME
-        value: Emilyventures Admin
+       generateValue: true
+      - key: ADMIM_NAME 
+        value: Emilyventures
       - key: ADMIN_EMAIL
         sync: false
       - key: ADMIN_PASSWORD
-        sync: false
+        sync: false 
       - key: PAYSTACK_PUBLIC_KEY
-        sync: false
+        sync: false 
       - key: PAYSTACK_SECRET_KEY
         sync: false
       - key: PAYSTACK_WEBHOOK_SECRET

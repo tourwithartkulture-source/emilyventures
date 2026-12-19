@@ -1,3 +1,4 @@
+
 services:
   - type: web
     name: emilyventures
@@ -6,24 +7,25 @@ services:
     buildCommand: npm install
     startCommand: npm start
     healthCheckPath: /api/health
-    envers:
+    envVars:
       - key: NODE_ENV
-        value: production 
+        value: production
       - key: PAYMENT_CURRENCY
         value: USD
       - key: BASE_URL
-        sync: false 
+        sync: false
       - key: JWT_SECRET
-       generateValue: true
-      - key: ADMIM_NAME 
+        generateValue: true
+      - key: ADMIN_NAME
         value: Emilyventures
       - key: ADMIN_EMAIL
         sync: false
       - key: ADMIN_PASSWORD
-        sync: false 
+        sync: false
       - key: PAYSTACK_PUBLIC_KEY
-        sync: false 
+        sync: false
       - key: PAYSTACK_SECRET_KEY
         sync: false
       - key: PAYSTACK_WEBHOOK_SECRET
         sync: false
+        

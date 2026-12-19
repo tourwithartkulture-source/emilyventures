@@ -7,14 +7,14 @@ services:
     startCommand: npm start
     healthCheckPath: /api/health
     disk:
-      name: emilyventures-data
-      mountPath: /var/data
-      sizeGB: 1
+      name: 
+      mountPath: 
+      sizeGB: 
     envVars:
       - key: NODE_ENV
         value: production
       - key: DATA_DIR
-        value: /var/data
+        value: .
       - key: PAYMENT_CURRENCY
         value: USD
       - key: BASE_URL

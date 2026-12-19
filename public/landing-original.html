@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#42165d">
+  <meta name="description" content="Find your next escape with Emilyventures. Thoughtful trips, travel tips and unforgettable coastal adventures.">
+  <title>Emilyventures — Find Your Next Escape</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Emilyventures home"><span>Emilyventures</span><span class="brand-flight" aria-hidden="true">✈</span><i class="brand-trail" aria-hidden="true"></i></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#trips">Trips</a><a href="#about">About</a><a href="#tips">Travel Tips</a><a href="#journal">Blog</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions"><button class="search-toggle" aria-label="Search">⌕</button><a class="button button-dark button-small" href="#plan"><span>✈</span> Plan Your Trip</a></div>
+  </header>
+  <main id="home">
+    <section class="hero" aria-label="Coastal Escape featured trip">
+      <div class="hero-shade"></div>
+      <div class="flight-path" aria-hidden="true">〰〰〰〰〰 ✈</div>
+      <div class="hero-content">
+        <span class="eyebrow">Solo Explorer Tour</span>
+        <h1>Coastal Escape</h1>
+        <p>Discover the breathtaking coastlines of the United States<br class="desktop-only"> on a solo adventure.</p>
+        <div class="trip-meta"><span>♟ &nbsp;United States</span><span>▦ &nbsp;7 Days</span><span>♙ &nbsp;Solo Tour</span></div>
+      </div>
+      <a href="#highlights" class="scroll-cue" aria-label="Explore trip details">↓</a>
+    </section>
+
+    <section class="trip-layout" id="trips">
+      <div class="trip-main">
+        <section class="highlights" id="highlights">
+          <div class="highlights-copy">
+            <h2>Trip Highlights</h2>
+            <ul class="check-list"><li>Explore stunning coastal towns and beaches</li><li>Experience local culture and cuisine</li><li>Enjoy flexible solo travel</li></ul>
+          </div>
+          <img class="highlight-image" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=85" alt="Golden sunset over a beautiful sandy beach">
+        </section>
+        <section class="itinerary" id="about">
+          <h2>Itinerary Overview</h2>
+          <div class="timeline">
+            <article class="day"><span class="dot"></span><strong>Day 1</strong><p>Arrive in the United States — Welcome &amp; Check-in</p></article>
+            <article class="day"><span class="dot"></span><strong>Day 2</strong><p>Coastal City Tour &amp; Beach Time</p></article>
+            <article class="day"><span class="dot"></span><strong>Day 3</strong><p>Discover seaside villages, local markets and hidden gems</p></article>
+            <article class="day"><span class="dot"></span><strong>Day 4</strong><p>A relaxed day for ocean views and your own adventures</p></article>
+            <article class="day"><span class="dot"></span><strong>Day 5</strong><p>Coastal food experience and sunset by the water</p></article>
+            <article class="day"><span class="dot"></span><strong>Day 6</strong><p>Choose your favourite activity or explore at your pace</p></article>
+            <article class="day"><span class="dot"></span><strong>Day 7</strong><p>Breakfast, check-out and farewell</p></article>
+          </div>
+        </section>
+        <section class="why-us" id="tips"><h2>Travel your way</h2><p>Thoughtful itineraries, room to explore and friendly support along the way. Whether this is your first solo trip or your tenth, make the journey your own.</p><a href="#journal" class="text-link">Explore travel tips <span>→</span></a></section>
+      </div>
+
+      <aside class="booking-card" id="plan">
+        <p class="from-label">From</p><div class="price-line"><strong>$1,499</strong><span>per person</span></div>
+        <button class="button button-pink book-button" data-open-booking>✈ &nbsp;Book This Trip</button>
+        <div class="card-divider"></div>
+        <ul class="booking-facts"><li><span>▦</span>7 Days</li><li><span>♥</span>United States</li><li><span>♟</span>Solo Tour</li></ul>
+        <div class="card-divider"></div>
+        <h3>Travel with Confidence</h3>
+        <ul class="confidence-list"><li>Flexible Booking</li><li>24/7 Support</li><li>Trusted by Solo Travelers</li></ul>
+        <p class="fine-print">*Price is an illustrative starting rate. Final availability and inclusions are confirmed before payment.</p>
+      </aside>
+    </section>
+
+    <section class="journal-section" id="journal"><div><span class="section-kicker">THE EMILYVENTURES JOURNAL</span><h2>Little tips for big adventures.</h2><p>Inspiration and practical advice to help you travel with confidence.</p></div><a class="button button-dark" href="#contact">Get travel inspiration <span>→</span></a></section>
+    <section class="contact-section" id="contact"><div><span class="section-kicker">LET'S PLAN SOMETHING LOVELY</span><h2>Your next chapter starts here.</h2><p>Tell us what kind of adventure you have in mind and we'll help you take the first step.</p></div><a class="button button-pink" href="mailto:hello@emilyventures.example">Contact Emilyventures</a></section>
+  </main>
+  <footer><a class="footer-brand" href="#home">Emilyventures</a><span>Made for the moments that take your breath away.</span><span>© <span id="year"></span> Emilyventures</span></footer>
+
+  <div class="modal" id="booking-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel"><button class="modal-close" aria-label="Close booking form">×</button><span class="section-kicker">COASTAL ESCAPE · 7 DAYS</span><h2 id="modal-title">Let's plan your trip.</h2><p>Share a few details and the Emilyventures team can follow up with availability and a personalised quote.</p>
+      <form id="booking-form"><label>Your name<input name="name" required placeholder="Full name"></label><label>Email address<input name="email" type="email" required placeholder="you@example.com"></label><div class="form-row"><label>Preferred month<input name="month" type="month"></label><label>Travellers<select name="travellers"><option>1 traveller</option><option>2 travellers</option><option>3+ travellers</option></select></label></div><label>Anything you'd like us to know?<textarea name="message" rows="3" placeholder="Your travel plans, questions or preferences..."></textarea></label><button class="button button-pink" type="submit">Prepare my enquiry</button><p class="form-note">This demo form opens an email draft; it does not take payment or confirm a booking.</p></form>
+    </div>
+  </div>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>

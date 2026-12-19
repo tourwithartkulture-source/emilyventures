@@ -2,22 +2,22 @@ services:
   - type: web
     name: emilyventures
     runtime: node
-    plan: starter
+    plan: starter 
     buildCommand: npm install
     startCommand: npm start
     healthCheckPath: /api/health
     disk:
-      name: 
-      mountPath: 
-      sizeGB: 
+      name: emilyventures-data
+      mountPath: /var/data
+      sizeGB: 1
     envVars:
       - key: NODE_ENV
         value: production
       - key: DATA_DIR
-        value: .
+        value: /var/data
       - key: PAYMENT_CURRENCY
         value: USD
-      - key: BASE_URL
+      - key:BASE_URL
         sync: false
       - key: JWT_SECRET
         generateValue: true

@@ -17,7 +17,7 @@ services:
         value: /var/data
       - key: PAYMENT_CURRENCY
         value: USD
-      - key:BASE_URL
+      - key: BASE_URL
         sync: false
       - key: JWT_SECRET
         generateValue: true

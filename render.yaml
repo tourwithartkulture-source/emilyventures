@@ -7,12 +7,12 @@ services:
     startCommand: npm start
     healthCheckPath: /api/health
     envers:
-      - key: NOVE_ENV
+      - key: NODE_ENV
         value: production 
       - key: PAYMENT_CURRENCY
         value: USD
       - key: BASE_URL
-        sync: falae
+        sync: false 
       - key: JWT_SECRET
        generateValue: true
       - key: ADMIM_NAME 
